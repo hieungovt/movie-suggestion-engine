@@ -1,0 +1,18 @@
+# LangChain 0.2.x line so `from langchain.chains import RetrievalQA` works
+langchain==0.3.26
+langchain-community==0.3.27
+langchain-text-splitters
+
+# Groq client + LC integration compatible with 0.2.x
+langchain-groq
+groq
+
+# Hugging Face integration for embeddings/pipelines
+langchain-huggingface
+
+# Your other deps
+chromadb
+streamlit
+pandas
+python-dotenv
+sentence-transformers
