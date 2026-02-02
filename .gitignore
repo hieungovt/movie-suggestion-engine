@@ -2,3 +2,12 @@ venv/
 logs/
 ANIME_RECOMMENDER.egg-info/
 .env
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+app/chroma_db/
+data/anime_*.csv
+data/movies_update.zip
